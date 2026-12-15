@@ -7,7 +7,7 @@ public class apptest {
 
          System.out.println("testing java application");
          
-         System.out.println("value of a: " +a);
+         System.out.println("value of a: " +a); 
          System.out.println("value of b: " +b);
          System.out.println("calculated sum: " +sum);
 
